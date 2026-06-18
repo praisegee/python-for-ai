@@ -1,0 +1,33 @@
+# venv & python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# editor / OS / tools
+.vscode/
+.idea/
+.DS_Store
+.claude/
+
+# generated artifacts (kept out of repo; regenerable via the practicals)
+**/output/
+**/case_study_output/
+*.joblib
+*.keras
+*.h5
+*.tflite
+
+# local dbs the FastAPI CRUD practical creates
+*.sqlite
+*.db
+crud_api.db
+
+# TF / Keras cached datasets
+~/.keras/
+.keras_datasets/
+
+# logs
+logs/
+*.log
